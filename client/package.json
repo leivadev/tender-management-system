@@ -27,7 +27,7 @@
     "lucide-react": "^1.54.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.2",
+    "react-router-dom": "^7.18.7",
     "recharts": "^3.10.1",
     "sonner": "^2.0.8",
     "swagger-ui-dist": "^5.33.3",
